@@ -11,6 +11,7 @@ Welcome to the adocblog wiki!
 - [X] add pagination to users and settings
 - [X] page controller view by docId
 
+- Form validation for create/edit Pages
 - Add db conn pool data config
 - pom war - build lib/adocblog.jar
 - package exclude test folder and tmp code
