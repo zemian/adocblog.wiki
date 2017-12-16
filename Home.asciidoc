@@ -2,14 +2,14 @@ Welcome to the adocblog wiki!
 
 == adocblog todos
 
-[x] blog create/edit drop down
-[x] page create/edit drop down
-[x] fix search with validation
-[x] Add ExtClasspathConfigurator for logback
-[x] add blog get validation
-[x] improve error message and hide stacktrace from user
-[x] add pagination to users and settings
-[x] page controller view by docId
+[X] blog create/edit drop down
+[X] page create/edit drop down
+[X] fix search with validation
+[X] Add ExtClasspathConfigurator for logback
+[X] add blog get validation
+[X] improve error message and hide stacktrace from user
+[X] add pagination to users and settings
+[X] page controller view by docId
 
 - Add db conn pool data config
 - pom war - build lib/adocblog.jar
