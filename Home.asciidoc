@@ -1,9 +1,15 @@
 Welcome to the adocblog wiki!
 
 == adocblog todos
-- blog create/edit drop down
-- page create/edit drop down
-- page controller view by docId
+[x] blog create/edit drop down
+[x] page create/edit drop down
+[x] fix search with validation
+[x] Add ExtClasspathConfigurator for logback
+[x] add blog get validation
+[x] improve error message and hide stacktrace from user
+[x] add pagination to users and settings
+[x] page controller view by docId
+- Add db conn pool data config
 - pom war - build lib/adocblog.jar
 - package exclude test folder and tmp code
 - readme - instruction to override app.properties and crypto key
