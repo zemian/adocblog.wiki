@@ -1,8 +1,36 @@
-Welcome to the adocblog wiki!
+= ADocBlog
+
+A blog application that supports asciidoc format.
+
+https://github.com/zemian/adocblog
+
+
+== Features
+
+The `adocblog` is a simple Java based web application for authors to publish and manage their
+`Blog` posts. The application also allows administrators to edit and manage the site as `Page` document.
+
+.Blog managment
+* Write blog post using `asciidoc` or `html` format.
+* Store blog post in Postgres DB
+* Updated blog post should be versioned.
+* Allow specific content version to be published or unpublished.
+* Provide UI to manage posts as admin users.
+* Provide UI to view posts as public users.
+
+.Page (site) management
+* Write page doc using `FTL` (FreeMarker Template) format
+* Store page doc in Postgres DB
+* Updated page doc should be versioned.
+* Allow specific content version to be published or unpublished.
+* Provide UI to manage page docs as admin users.
+* Provide UI to view page docs as public users.
+
+== Documentations
 
 link:DeveloperGuide[Developer Guide]
 
-== adocblog todos
+== TODOs
 
 - [X] blog create/edit drop down
 - [X] page create/edit drop down
