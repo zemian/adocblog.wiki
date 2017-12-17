@@ -1,5 +1,7 @@
 Welcome to the adocblog wiki!
 
+link:DeveloperGuide[Developer Guide]
+
 == adocblog todos
 
 - [X] blog create/edit drop down
